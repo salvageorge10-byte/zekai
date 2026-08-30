@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "lib/prospectos/sitio-ia.ts"
+        ],
+        "createdAt": "2026-08-29T20:52:28.999Z",
+        "reason": "Claude: coincide con texto de prompt para la IA (instrucciones de cómo escribir <img> en el HTML generado), no un <img> real en la UI de la app"
+      }
+    ]
+  }
+}
